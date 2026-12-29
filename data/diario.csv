@@ -86,6 +86,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Arequipa,oferta_pollo_vivo,t,prom_7d,2026-12-22,137.0
 2026-12-23,Arequipa,oferta_pollo_vivo,t,prom_7d,2026-12-23,132.0
 2026-12-24,Arequipa,oferta_pollo_vivo,t,prom_7d,2026-12-24,130.0
+2026-12-28,Arequipa,oferta_pollo_vivo,t,prom_7d,2026-12-28,132.0
 2026-08-19,Arequipa,oferta_pollo_vivo,t,valor,2026-08-17,118.0
 2026-08-19,Arequipa,oferta_pollo_vivo,t,valor,2026-08-18,83.0
 2026-08-20,Arequipa,oferta_pollo_vivo,t,valor,2026-08-18,118.0
@@ -243,6 +244,8 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-23,Arequipa,oferta_pollo_vivo,t,valor,2026-12-22,130.0
 2026-12-24,Arequipa,oferta_pollo_vivo,t,valor,2026-12-22,130.0
 2026-12-24,Arequipa,oferta_pollo_vivo,t,valor,2026-12-23,163.0
+2026-12-28,Arequipa,oferta_pollo_vivo,t,valor,2026-12-26,173.0
+2026-12-28,Arequipa,oferta_pollo_vivo,t,valor,2026-12-27,166.0
 2026-08-19,Arequipa,oferta_pollo_vivo,t,var_pct,2026-08-19,-29.31
 2026-08-20,Arequipa,oferta_pollo_vivo,t,var_pct,2026-08-20,9.06
 2026-08-21,Arequipa,oferta_pollo_vivo,t,var_pct,2026-08-21,-2.19
@@ -317,6 +320,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Arequipa,oferta_pollo_vivo,t,var_pct,2026-12-22,-19.48
 2026-12-23,Arequipa,oferta_pollo_vivo,t,var_pct,2026-12-23,17.85
 2026-12-24,Arequipa,oferta_pollo_vivo,t,var_pct,2026-12-24,25.33
+2026-12-28,Arequipa,oferta_pollo_vivo,t,var_pct,2026-12-28,-4.1
 2026-08-19,Arequipa,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-08-19,7.56
 2026-08-20,Arequipa,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-08-20,7.56
 2026-08-21,Arequipa,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-08-21,7.52
@@ -404,6 +408,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Arequipa,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-12-22,7.96
 2026-12-23,Arequipa,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-12-23,7.95
 2026-12-24,Arequipa,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-12-24,7.95
+2026-12-28,Arequipa,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-12-28,8.0
 2026-08-19,Arequipa,pollo_vivo_mayorista,S/ por kg,valor,2026-08-17,7.49
 2026-08-19,Arequipa,pollo_vivo_mayorista,S/ por kg,valor,2026-08-18,7.45
 2026-08-20,Arequipa,pollo_vivo_mayorista,S/ por kg,valor,2026-08-18,7.48
@@ -561,6 +566,8 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-23,Arequipa,pollo_vivo_mayorista,S/ por kg,valor,2026-12-22,8.02
 2026-12-24,Arequipa,pollo_vivo_mayorista,S/ por kg,valor,2026-12-22,8.02
 2026-12-24,Arequipa,pollo_vivo_mayorista,S/ por kg,valor,2026-12-23,8.02
+2026-12-28,Arequipa,pollo_vivo_mayorista,S/ por kg,valor,2026-12-26,7.84
+2026-12-28,Arequipa,pollo_vivo_mayorista,S/ por kg,valor,2026-12-27,7.78
 2026-08-19,Arequipa,pollo_vivo_mayorista,S/ por kg,var_pct,2026-08-19,-0.58
 2026-08-20,Arequipa,pollo_vivo_mayorista,S/ por kg,var_pct,2026-08-20,0.29
 2026-08-21,Arequipa,pollo_vivo_mayorista,S/ por kg,var_pct,2026-08-21,-3.83
@@ -635,6 +642,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Arequipa,pollo_vivo_mayorista,S/ por kg,var_pct,2026-12-22,0.64
 2026-12-23,Arequipa,pollo_vivo_mayorista,S/ por kg,var_pct,2026-12-23,-0.55
 2026-12-24,Arequipa,pollo_vivo_mayorista,S/ por kg,var_pct,2026-12-24,-0.03
+2026-12-28,Arequipa,pollo_vivo_mayorista,S/ por kg,var_pct,2026-12-28,-0.78
 2026-08-19,Lima,bonito,S/ por kg,prom_7d,2026-08-19,8.2
 2026-08-20,Lima,bonito,S/ por kg,prom_7d,2026-08-20,8.24
 2026-08-21,Lima,bonito,S/ por kg,prom_7d,2026-08-21,8.33
@@ -722,6 +730,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,bonito,S/ por kg,prom_7d,2026-12-22,8.94
 2026-12-23,Lima,bonito,S/ por kg,prom_7d,2026-12-23,8.76
 2026-12-24,Lima,bonito,S/ por kg,prom_7d,2026-12-24,8.54
+2026-12-28,Lima,bonito,S/ por kg,prom_7d,2026-12-28,8.76
 2026-08-19,Lima,bonito,S/ por kg,valor,2026-08-18,9.0
 2026-08-19,Lima,bonito,S/ por kg,valor,2026-08-19,8.2
 2026-08-20,Lima,bonito,S/ por kg,valor,2026-08-19,8.2
@@ -1907,6 +1916,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,gallina_colorada,S/ por kg,prom_7d,2026-12-22,6.2
 2026-12-23,Lima,gallina_colorada,S/ por kg,prom_7d,2026-12-23,6.2
 2026-12-24,Lima,gallina_colorada,S/ por kg,prom_7d,2026-12-24,6.2
+2026-12-28,Lima,gallina_colorada,S/ por kg,prom_7d,2026-12-28,6.17
 2020-01-03,Lima,gallina_colorada,S/ por kg,valor,2020-01-02,6.5
 2020-01-03,Lima,gallina_colorada,S/ por kg,valor,2020-01-03,6.51
 2020-01-06,Lima,gallina_colorada,S/ por kg,valor,2020-01-05,6.34
@@ -3831,6 +3841,8 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-23,Lima,gallina_colorada,S/ por kg,valor,2026-12-23,6.2
 2026-12-24,Lima,gallina_colorada,S/ por kg,valor,2026-12-23,6.2
 2026-12-24,Lima,gallina_colorada,S/ por kg,valor,2026-12-24,6.2
+2026-12-28,Lima,gallina_colorada,S/ por kg,valor,2026-12-27,6.07
+2026-12-28,Lima,gallina_colorada,S/ por kg,valor,2026-12-28,6.07
 2020-01-03,Lima,gallina_colorada,S/ por kg,var_pct,2020-01-03,0.2
 2020-01-06,Lima,gallina_colorada,S/ por kg,var_pct,2020-01-06,0.5
 2020-01-07,Lima,gallina_colorada,S/ por kg,var_pct,2020-01-07,0.2
@@ -4857,6 +4869,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,gallina_colorada,S/ por kg,var_pct,2026-12-22,0.0
 2026-12-23,Lima,gallina_colorada,S/ por kg,var_pct,2026-12-23,0.0
 2026-12-24,Lima,gallina_colorada,S/ por kg,var_pct,2026-12-24,0.0
+2026-12-28,Lima,gallina_colorada,S/ por kg,var_pct,2026-12-28,0.0
 2020-01-03,Lima,gallina_reproductora,S/ por kg,prom_7d,2020-01-03,8.62
 2020-01-06,Lima,gallina_reproductora,S/ por kg,prom_7d,2020-01-06,8.81
 2020-01-07,Lima,gallina_reproductora,S/ por kg,prom_7d,2020-01-07,8.85
@@ -6543,6 +6556,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,gallina_reproductora,S/ por kg,prom_7d,2026-12-22,6.97
 2026-12-23,Lima,gallina_reproductora,S/ por kg,prom_7d,2026-12-23,7.0
 2026-12-24,Lima,gallina_reproductora,S/ por kg,prom_7d,2026-12-24,7.04
+2026-12-28,Lima,gallina_reproductora,S/ por kg,prom_7d,2026-12-28,7.36
 2020-01-03,Lima,gallina_reproductora,S/ por kg,valor,2020-01-02,8.57
 2020-01-03,Lima,gallina_reproductora,S/ por kg,valor,2020-01-03,8.62
 2020-01-06,Lima,gallina_reproductora,S/ por kg,valor,2020-01-05,9.2
@@ -9691,6 +9705,8 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-23,Lima,gallina_reproductora,S/ por kg,valor,2026-12-23,7.27
 2026-12-24,Lima,gallina_reproductora,S/ por kg,valor,2026-12-23,7.27
 2026-12-24,Lima,gallina_reproductora,S/ por kg,valor,2026-12-24,7.57
+2026-12-28,Lima,gallina_reproductora,S/ por kg,valor,2026-12-27,7.57
+2026-12-28,Lima,gallina_reproductora,S/ por kg,valor,2026-12-28,7.63
 2020-01-03,Lima,gallina_reproductora,S/ por kg,var_pct,2020-01-03,0.6
 2020-01-06,Lima,gallina_reproductora,S/ por kg,var_pct,2020-01-06,-0.9
 2020-01-07,Lima,gallina_reproductora,S/ por kg,var_pct,2020-01-07,0.8
@@ -11342,6 +11358,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,gallina_reproductora,S/ por kg,var_pct,2026-12-22,0.0
 2026-12-23,Lima,gallina_reproductora,S/ por kg,var_pct,2026-12-23,0.9
 2026-12-24,Lima,gallina_reproductora,S/ por kg,var_pct,2026-12-24,4.1
+2026-12-28,Lima,gallina_reproductora,S/ por kg,var_pct,2026-12-28,0.9
 2020-01-03,Lima,huevo_rosado,S/ por kg,prom_7d,2020-01-03,3.61
 2020-01-06,Lima,huevo_rosado,S/ por kg,prom_7d,2020-01-06,3.53
 2020-01-07,Lima,huevo_rosado,S/ por kg,prom_7d,2020-01-07,3.52
@@ -13033,6 +13050,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,huevo_rosado,S/ por kg,prom_7d,2026-12-22,4.66
 2026-12-23,Lima,huevo_rosado,S/ por kg,prom_7d,2026-12-23,4.67
 2026-12-24,Lima,huevo_rosado,S/ por kg,prom_7d,2026-12-24,4.67
+2026-12-28,Lima,huevo_rosado,S/ por kg,prom_7d,2026-12-28,4.65
 2020-01-03,Lima,huevo_rosado,S/ por kg,valor,2020-01-02,3.5
 2020-01-03,Lima,huevo_rosado,S/ por kg,valor,2020-01-03,3.49
 2020-01-06,Lima,huevo_rosado,S/ por kg,valor,2020-01-05,3.49
@@ -15963,6 +15981,8 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-23,Lima,huevo_rosado,S/ por kg,valor,2026-12-23,4.65
 2026-12-24,Lima,huevo_rosado,S/ por kg,valor,2026-12-23,4.65
 2026-12-24,Lima,huevo_rosado,S/ por kg,valor,2026-12-24,4.65
+2026-12-28,Lima,huevo_rosado,S/ por kg,valor,2026-12-27,4.65
+2026-12-28,Lima,huevo_rosado,S/ por kg,valor,2026-12-28,4.6
 2020-01-03,Lima,huevo_rosado,S/ por kg,var_pct,2020-01-03,-0.3
 2020-01-06,Lima,huevo_rosado,S/ por kg,var_pct,2020-01-06,0.3
 2020-01-07,Lima,huevo_rosado,S/ por kg,var_pct,2020-01-07,0.0
@@ -17420,6 +17440,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,huevo_rosado,S/ por kg,var_pct,2026-12-22,0.0
 2026-12-23,Lima,huevo_rosado,S/ por kg,var_pct,2026-12-23,0.0
 2026-12-24,Lima,huevo_rosado,S/ por kg,var_pct,2026-12-24,0.0
+2026-12-28,Lima,huevo_rosado,S/ por kg,var_pct,2026-12-28,-1.1
 2026-08-19,Lima,jurel,S/ por kg,prom_7d,2026-08-19,9.69
 2026-08-20,Lima,jurel,S/ por kg,prom_7d,2026-08-20,9.58
 2026-08-21,Lima,jurel,S/ por kg,prom_7d,2026-08-21,9.72
@@ -17507,6 +17528,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,jurel,S/ por kg,prom_7d,2026-12-22,12.2
 2026-12-23,Lima,jurel,S/ por kg,prom_7d,2026-12-23,12.28
 2026-12-24,Lima,jurel,S/ por kg,prom_7d,2026-12-24,12.53
+2026-12-28,Lima,jurel,S/ por kg,prom_7d,2026-12-28,13.55
 2026-08-19,Lima,jurel,S/ por kg,valor,2026-08-18,8.3
 2026-08-19,Lima,jurel,S/ por kg,valor,2026-08-19,9.5
 2026-08-20,Lima,jurel,S/ por kg,valor,2026-08-19,9.5
@@ -19396,6 +19418,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,peso_promedio_pollo_vivo,kg por unidad,prom_7d,2026-12-22,2.714
 2026-12-23,Lima,peso_promedio_pollo_vivo,kg por unidad,prom_7d,2026-12-23,2.713
 2026-12-24,Lima,peso_promedio_pollo_vivo,kg por unidad,prom_7d,2026-12-24,2.714
+2026-12-28,Lima,peso_promedio_pollo_vivo,kg por unidad,prom_7d,2026-12-28,2.742
 2020-01-02,Lima,peso_promedio_pollo_vivo,kg por unidad,valor,2020-01-01,2.81
 2020-01-02,Lima,peso_promedio_pollo_vivo,kg por unidad,valor,2020-01-02,2.75
 2020-01-03,Lima,peso_promedio_pollo_vivo,kg por unidad,valor,2020-01-02,2.75
@@ -22718,6 +22741,8 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-23,Lima,peso_promedio_pollo_vivo,kg por unidad,valor,2026-12-23,2.688
 2026-12-24,Lima,peso_promedio_pollo_vivo,kg por unidad,valor,2026-12-23,2.688
 2026-12-24,Lima,peso_promedio_pollo_vivo,kg por unidad,valor,2026-12-24,2.795
+2026-12-28,Lima,peso_promedio_pollo_vivo,kg por unidad,valor,2026-12-27,2.701
+2026-12-28,Lima,peso_promedio_pollo_vivo,kg por unidad,valor,2026-12-28,2.786
 2020-01-02,Lima,peso_promedio_pollo_vivo,kg por unidad,var_pct,2020-01-02,-1.9
 2020-01-03,Lima,peso_promedio_pollo_vivo,kg por unidad,var_pct,2020-01-03,-0.6
 2020-01-06,Lima,peso_promedio_pollo_vivo,kg por unidad,var_pct,2020-01-06,1.5
@@ -24471,6 +24496,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,peso_promedio_pollo_vivo,kg por unidad,var_pct,2026-12-22,-1.0
 2026-12-23,Lima,peso_promedio_pollo_vivo,kg por unidad,var_pct,2026-12-23,-0.7
 2026-12-24,Lima,peso_promedio_pollo_vivo,kg por unidad,var_pct,2026-12-24,4.0
+2026-12-28,Lima,peso_promedio_pollo_vivo,kg por unidad,var_pct,2026-12-28,3.1
 2020-01-02,Lima,pollo_eviscerado_consumidor,S/ por kg,prom_7d,2020-01-02,7.02
 2020-01-03,Lima,pollo_eviscerado_consumidor,S/ por kg,prom_7d,2020-01-03,6.95
 2020-01-06,Lima,pollo_eviscerado_consumidor,S/ por kg,prom_7d,2020-01-06,6.95
@@ -26188,6 +26214,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,pollo_eviscerado_consumidor,S/ por kg,prom_7d,2026-12-22,11.58
 2026-12-23,Lima,pollo_eviscerado_consumidor,S/ por kg,prom_7d,2026-12-23,11.58
 2026-12-24,Lima,pollo_eviscerado_consumidor,S/ por kg,prom_7d,2026-12-24,11.6
+2026-12-28,Lima,pollo_eviscerado_consumidor,S/ por kg,prom_7d,2026-12-28,11.63
 2020-01-03,Lima,pollo_eviscerado_consumidor,S/ por kg,valor,2020-01-03,6.91
 2020-01-06,Lima,pollo_eviscerado_consumidor,S/ por kg,valor,2020-01-06,7.02
 2020-01-07,Lima,pollo_eviscerado_consumidor,S/ por kg,valor,2020-01-06,6.91
@@ -27932,6 +27959,8 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-23,Lima,pollo_eviscerado_consumidor,S/ por kg,valor,2026-12-23,11.6
 2026-12-24,Lima,pollo_eviscerado_consumidor,S/ por kg,valor,2026-12-23,11.64
 2026-12-24,Lima,pollo_eviscerado_consumidor,S/ por kg,valor,2026-12-24,11.64
+2026-12-28,Lima,pollo_eviscerado_consumidor,S/ por kg,valor,2026-12-27,11.64
+2026-12-28,Lima,pollo_eviscerado_consumidor,S/ por kg,valor,2026-12-28,11.68
 2020-03-25,Lima,pollo_eviscerado_consumidor,S/ por kg,var_pct,2020-03-25,-1.7
 2020-03-26,Lima,pollo_eviscerado_consumidor,S/ por kg,var_pct,2020-03-26,-1.6
 2020-03-27,Lima,pollo_eviscerado_consumidor,S/ por kg,var_pct,2020-03-27,-2.5
@@ -28093,6 +28122,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,pollo_eviscerado_consumidor,S/ por kg,var_pct,2026-12-22,0.0
 2026-12-23,Lima,pollo_eviscerado_consumidor,S/ por kg,var_pct,2026-12-23,0.0
 2026-12-24,Lima,pollo_eviscerado_consumidor,S/ por kg,var_pct,2026-12-24,0.0
+2026-12-28,Lima,pollo_eviscerado_consumidor,S/ por kg,var_pct,2026-12-28,0.3
 2020-01-02,Lima,pollo_vivo_granja,S/ por kg,prom_7d,2020-01-02,4.2
 2020-01-03,Lima,pollo_vivo_granja,S/ por kg,prom_7d,2020-01-03,4.2
 2020-01-06,Lima,pollo_vivo_granja,S/ por kg,prom_7d,2020-01-06,4.1
@@ -29845,6 +29875,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,pollo_vivo_granja,S/ por kg,prom_7d,2026-12-22,7.2
 2026-12-23,Lima,pollo_vivo_granja,S/ por kg,prom_7d,2026-12-23,7.2
 2026-12-24,Lima,pollo_vivo_granja,S/ por kg,prom_7d,2026-12-24,7.2
+2026-12-28,Lima,pollo_vivo_granja,S/ por kg,prom_7d,2026-12-28,7.19
 2020-01-02,Lima,pollo_vivo_granja,S/ por kg,valor,2020-01-01,4.24
 2020-01-02,Lima,pollo_vivo_granja,S/ por kg,valor,2020-01-02,4.21
 2020-01-03,Lima,pollo_vivo_granja,S/ por kg,valor,2020-01-02,4.21
@@ -33165,6 +33196,8 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-23,Lima,pollo_vivo_granja,S/ por kg,valor,2026-12-23,7.2
 2026-12-24,Lima,pollo_vivo_granja,S/ por kg,valor,2026-12-23,7.2
 2026-12-24,Lima,pollo_vivo_granja,S/ por kg,valor,2026-12-24,7.18
+2026-12-28,Lima,pollo_vivo_granja,S/ por kg,valor,2026-12-27,7.18
+2026-12-28,Lima,pollo_vivo_granja,S/ por kg,valor,2026-12-28,7.16
 2020-01-02,Lima,pollo_vivo_granja,S/ por kg,var_pct,2020-01-02,-0.7
 2020-01-03,Lima,pollo_vivo_granja,S/ por kg,var_pct,2020-01-03,-7.6
 2020-01-06,Lima,pollo_vivo_granja,S/ por kg,var_pct,2020-01-06,0.0
@@ -34917,6 +34950,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,pollo_vivo_granja,S/ por kg,var_pct,2026-12-22,0.1
 2026-12-23,Lima,pollo_vivo_granja,S/ por kg,var_pct,2026-12-23,-0.1
 2026-12-24,Lima,pollo_vivo_granja,S/ por kg,var_pct,2026-12-24,-0.3
+2026-12-28,Lima,pollo_vivo_granja,S/ por kg,var_pct,2026-12-28,-0.3
 2020-01-02,Lima,pollo_vivo_mayorista,S/ por kg,prom_7d,2020-01-02,4.29
 2020-01-03,Lima,pollo_vivo_mayorista,S/ por kg,prom_7d,2020-01-03,4.32
 2020-01-06,Lima,pollo_vivo_mayorista,S/ por kg,prom_7d,2020-01-06,4.26
@@ -36670,6 +36704,7 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-12-22,7.4
 2026-12-23,Lima,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-12-23,7.4
 2026-12-24,Lima,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-12-24,7.4
+2026-12-28,Lima,pollo_vivo_mayorista,S/ por kg,prom_7d,2026-12-28,7.4
 2020-01-02,Lima,pollo_vivo_mayorista,S/ por kg,valor,2020-01-01,4.35
 2020-01-02,Lima,pollo_vivo_mayorista,S/ por kg,valor,2020-01-02,4.35
 2020-01-03,Lima,pollo_vivo_mayorista,S/ por kg,valor,2020-01-02,4.35
@@ -39992,6 +40027,8 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-23,Lima,pollo_vivo_mayorista,S/ por kg,valor,2026-12-23,7.4
 2026-12-24,Lima,pollo_vivo_mayorista,S/ por kg,valor,2026-12-23,7.4
 2026-12-24,Lima,pollo_vivo_mayorista,S/ por kg,valor,2026-12-24,7.4
+2026-12-28,Lima,pollo_vivo_mayorista,S/ por kg,valor,2026-12-27,7.4
+2026-12-28,Lima,pollo_vivo_mayorista,S/ por kg,valor,2026-12-28,7.4
 2020-01-02,Lima,pollo_vivo_mayorista,S/ por kg,var_pct,2020-01-02,0.0
 2020-01-03,Lima,pollo_vivo_mayorista,S/ por kg,var_pct,2020-01-03,-4.6
 2020-01-06,Lima,pollo_vivo_mayorista,S/ por kg,var_pct,2020-01-06,0.0
@@ -41745,3 +41782,4 @@ fecha_boletin,region,serie,unidad,metrica,fecha_dato,valor
 2026-12-22,Lima,pollo_vivo_mayorista,S/ por kg,var_pct,2026-12-22,0.0
 2026-12-23,Lima,pollo_vivo_mayorista,S/ por kg,var_pct,2026-12-23,0.0
 2026-12-24,Lima,pollo_vivo_mayorista,S/ por kg,var_pct,2026-12-24,0.0
+2026-12-28,Lima,pollo_vivo_mayorista,S/ por kg,var_pct,2026-12-28,0.0
