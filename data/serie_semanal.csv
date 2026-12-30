@@ -102,6 +102,7 @@ Arequipa,oferta_pollo_vivo,t,2026-12-23,163.0
 Arequipa,oferta_pollo_vivo,t,2026-12-26,173.0
 Arequipa,oferta_pollo_vivo,t,2026-12-27,166.0
 Arequipa,oferta_pollo_vivo,t,2026-12-28,135.0
+Arequipa,oferta_pollo_vivo,t,2026-12-29,138.0
 Arequipa,pollo_vivo_mayorista,S/ por kg,2026-08-17,7.49
 Arequipa,pollo_vivo_mayorista,S/ por kg,2026-08-18,7.48
 Arequipa,pollo_vivo_mayorista,S/ por kg,2026-08-19,7.5
@@ -205,6 +206,7 @@ Arequipa,pollo_vivo_mayorista,S/ por kg,2026-12-23,8.02
 Arequipa,pollo_vivo_mayorista,S/ por kg,2026-12-26,7.84
 Arequipa,pollo_vivo_mayorista,S/ por kg,2026-12-27,7.78
 Arequipa,pollo_vivo_mayorista,S/ por kg,2026-12-28,7.95
+Arequipa,pollo_vivo_mayorista,S/ por kg,2026-12-29,7.95
 Lima,bonito,S/ por kg,2026-08-18,9.0
 Lima,bonito,S/ por kg,2026-08-19,8.2
 Lima,bonito,S/ por kg,2026-08-20,8.8
@@ -292,6 +294,7 @@ Lima,bonito,S/ por kg,2026-12-17,9.15
 Lima,bonito,S/ por kg,2026-12-21,8.5
 Lima,bonito,S/ por kg,2026-12-22,8.5
 Lima,bonito,S/ por kg,2026-12-28,14.5
+Lima,bonito,S/ por kg,2026-12-29,16.5
 Lima,gallina_colorada,S/ por kg,2020-01-02,6.5
 Lima,gallina_colorada,S/ por kg,2020-01-03,6.51
 Lima,gallina_colorada,S/ por kg,2020-01-05,6.34
@@ -1670,6 +1673,7 @@ Lima,gallina_colorada,S/ por kg,2026-12-24,6.2
 Lima,gallina_colorada,S/ por kg,2026-12-27,6.07
 Lima,gallina_colorada,S/ por kg,2026-12-28,6.07
 Lima,gallina_colorada,S/ por kg,2026-12-29,6.07
+Lima,gallina_colorada,S/ por kg,2026-12-30,6.07
 Lima,gallina_reproductora,S/ por kg,2020-01-02,8.57
 Lima,gallina_reproductora,S/ por kg,2020-01-03,8.62
 Lima,gallina_reproductora,S/ por kg,2020-01-05,9.2
@@ -3690,6 +3694,7 @@ Lima,gallina_reproductora,S/ por kg,2026-12-24,7.57
 Lima,gallina_reproductora,S/ por kg,2026-12-27,7.57
 Lima,gallina_reproductora,S/ por kg,2026-12-28,7.63
 Lima,gallina_reproductora,S/ por kg,2026-12-29,7.73
+Lima,gallina_reproductora,S/ por kg,2026-12-30,8.07
 Lima,huevo_rosado,S/ por kg,2020-01-02,3.5
 Lima,huevo_rosado,S/ por kg,2020-01-03,3.49
 Lima,huevo_rosado,S/ por kg,2020-01-05,3.49
@@ -5518,6 +5523,7 @@ Lima,huevo_rosado,S/ por kg,2026-12-24,4.65
 Lima,huevo_rosado,S/ por kg,2026-12-27,4.65
 Lima,huevo_rosado,S/ por kg,2026-12-28,4.6
 Lima,huevo_rosado,S/ por kg,2026-12-29,4.6
+Lima,huevo_rosado,S/ por kg,2026-12-30,4.53
 Lima,jurel,S/ por kg,2026-08-18,8.3
 Lima,jurel,S/ por kg,2026-08-19,9.5
 Lima,jurel,S/ por kg,2026-08-20,10.0
@@ -5598,6 +5604,8 @@ Lima,jurel,S/ por kg,2026-12-14,11.5
 Lima,jurel,S/ por kg,2026-12-15,13.0
 Lima,jurel,S/ por kg,2026-12-16,11.5
 Lima,jurel,S/ por kg,2026-12-22,13.3
+Lima,jurel,S/ por kg,2026-12-29,11.9
+Lima,jurel,S/ por kg,2026-12-30,12.9
 Lima,oferta_pollo_vivo,t,2026-07-21,1866.0
 Lima,oferta_pollo_vivo,t,2026-07-22,1892.0
 Lima,oferta_pollo_vivo,t,2026-07-23,1877.0
@@ -5760,6 +5768,7 @@ Lima,oferta_pollo_vivo,t,2026-12-26,2282.0
 Lima,oferta_pollo_vivo,t,2026-12-27,2134.0
 Lima,oferta_pollo_vivo,t,2026-12-28,2272.0
 Lima,oferta_pollo_vivo,t,2026-12-29,2002.0
+Lima,oferta_pollo_vivo,t,2026-12-30,2213.0
 Lima,peso_promedio_pollo_vivo,kg por unidad,2020-01-01,2.81
 Lima,peso_promedio_pollo_vivo,kg por unidad,2020-01-02,2.75
 Lima,peso_promedio_pollo_vivo,kg por unidad,2020-01-03,2.74
@@ -7886,6 +7895,7 @@ Lima,peso_promedio_pollo_vivo,kg por unidad,2026-12-24,2.795
 Lima,peso_promedio_pollo_vivo,kg por unidad,2026-12-27,2.701
 Lima,peso_promedio_pollo_vivo,kg por unidad,2026-12-28,2.786
 Lima,peso_promedio_pollo_vivo,kg por unidad,2026-12-29,2.776
+Lima,peso_promedio_pollo_vivo,kg por unidad,2026-12-30,2.764
 Lima,pollo_eviscerado_consumidor,S/ por kg,2020-01-03,6.91
 Lima,pollo_eviscerado_consumidor,S/ por kg,2020-01-06,6.91
 Lima,pollo_eviscerado_consumidor,S/ por kg,2020-01-08,6.89
@@ -9025,6 +9035,7 @@ Lima,pollo_eviscerado_consumidor,S/ por kg,2026-12-24,11.64
 Lima,pollo_eviscerado_consumidor,S/ por kg,2026-12-27,11.64
 Lima,pollo_eviscerado_consumidor,S/ por kg,2026-12-28,11.43
 Lima,pollo_eviscerado_consumidor,S/ por kg,2026-12-29,11.43
+Lima,pollo_eviscerado_consumidor,S/ por kg,2026-12-30,11.47
 Lima,pollo_vivo_granja,S/ por kg,2020-01-01,4.24
 Lima,pollo_vivo_granja,S/ por kg,2020-01-02,4.21
 Lima,pollo_vivo_granja,S/ por kg,2020-01-03,3.89
@@ -11150,6 +11161,7 @@ Lima,pollo_vivo_granja,S/ por kg,2026-12-24,7.18
 Lima,pollo_vivo_granja,S/ por kg,2026-12-27,7.18
 Lima,pollo_vivo_granja,S/ por kg,2026-12-28,7.16
 Lima,pollo_vivo_granja,S/ por kg,2026-12-29,7.07
+Lima,pollo_vivo_granja,S/ por kg,2026-12-30,6.99
 Lima,pollo_vivo_mayorista,S/ por kg,2020-01-01,4.35
 Lima,pollo_vivo_mayorista,S/ por kg,2020-01-02,4.35
 Lima,pollo_vivo_mayorista,S/ por kg,2020-01-03,4.15
@@ -13276,3 +13288,4 @@ Lima,pollo_vivo_mayorista,S/ por kg,2026-12-24,7.4
 Lima,pollo_vivo_mayorista,S/ por kg,2026-12-27,7.4
 Lima,pollo_vivo_mayorista,S/ por kg,2026-12-28,7.4
 Lima,pollo_vivo_mayorista,S/ por kg,2026-12-29,7.3
+Lima,pollo_vivo_mayorista,S/ por kg,2026-12-30,7.2
